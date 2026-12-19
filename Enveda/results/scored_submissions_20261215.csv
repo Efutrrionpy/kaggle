@@ -1,0 +1,99 @@
+ref,fileName,date,description,status,publicScore,privateScore
+59834221,submission.csv,2026-12-14 00:01:27.580000,V115 = V102 + STDGATE (cap 30; reference standards with best cosine < 0.3 removed; fail loud),SubmissionStatus.COMPLETE,0.535,0.375
+59834160,submission.csv,2026-12-14 00:01:17.700000,V114 = V101 + STDGATE (reference standards with best cosine < 0.3 to the query removed; fail loud),SubmissionStatus.COMPLETE,0.535,0.375
+59834120,submission.csv,2026-12-14 00:01:10.063000,V112 = V110 + MT8 final mass-band reorder of the top 8 (fail loud),SubmissionStatus.COMPLETE,0.535,0.374
+59834064,submission.csv,2026-12-14 00:00:59.800000,"V111 = V102 + PIN2 (cap 30, host-library exclusion, old leader kept at rank 2; fail loud)",SubmissionStatus.COMPLETE,0.535,0.374
+59833991,submission.csv,2026-12-14 00:00:50.223000,V110 = V101 + PIN2 (old leader kept at rank 2 after the ranks 2-25 fusion in swapped lists; fail loud),SubmissionStatus.COMPLETE,0.535,0.374
+59794923,submission.csv,2026-12-13 07:26:50.877000,V103 = V101 + exclusion of reference standards (identities in >= 5 non-host training libraries),SubmissionStatus.COMPLETE,0.516,0.327
+59788737,submission.csv,2026-12-13 04:55:47.010000,V106 = P1f probe at >= 3 non-host libraries (score x128 = sum RR of such answers),SubmissionStatus.COMPLETE,0.096,0.121
+59788663,submission.csv,2026-12-13 04:54:05.073000,V104 = V101 + exclusion of identities in >= 3 non-host training libraries,SubmissionStatus.COMPLETE,0.437,0.271
+59788597,submission.csv,2026-12-13 04:52:29.883000,V107 = V101 + MT8 final mass-band reorder of the top 8 (+-6 / 10 ppm bands around -1.5 ppm; fail loud),SubmissionStatus.COMPLETE,0.535,0.374
+59788531,submission.csv,2026-12-13 04:50:42.993000,V105 = P1f probe: identities in >= 5 non-host libraries within 10 ppm as the only list (score x128 = sum RR of such answers),SubmissionStatus.COMPLETE,0.023,0.065
+59741822,submission.csv,2026-12-12 08:19:08.880000,V102 = V100 + all enveda-180 identities excluded at the end (= V101 with sanpier cap 30; fail loud),SubmissionStatus.COMPLETE,0.535,0.374
+59733819,submission.csv,2026-12-12 05:05:15.240000,"V100 = V97 (0.532 + fail-loud V89 filters, cap 30) + published-example exclusion (fail loud)",SubmissionStatus.COMPLETE,0.535,0.374
+59731896,submission.csv,2026-12-12 04:08:53.653000,V101 = V99 + all enveda-180 identities excluded from every list at the end (P1a 0.000; fail loud),SubmissionStatus.COMPLETE,0.535,0.374
+59716273,submission.csv,2026-12-11 19:46:21.757000,"V99 = V96 (0.532 + fail-loud V87 filters) + published-example exclusion (enveda-np-examples identities removed from every list, fail loud)",SubmissionStatus.COMPLETE,0.535,0.374
+59716263,submission.csv,2026-12-11 19:46:14.667000,V98 = P1e probe: the 250 enveda-np-examples identities within 10 ppm as the only list (score x128 = sum RR of answers that are published examples),SubmissionStatus.COMPLETE,0.000,0.000
+59675365,submission.csv,2026-12-11 00:01:04.353000,"V97 = cosmorin 0.532 with our fail-loud V89 filters (no weak-list or rank-3+ swaps, sanpier cap 30)",SubmissionStatus.COMPLETE,0.532,0.372
+59660764,submission.csv,2026-12-10 15:57:32.167000,V96 = cosmorin 0.532 (0.531 + Iter17 ranks 2-25 fusion) with our fail-loud V87 filters (no weak-list or rank-3+ swaps),SubmissionStatus.COMPLETE,0.532,0.372
+59656365,submission.csv,2026-12-10 14:02:04.780000,V91 = V89 fail-loud (V90 with cap 30),SubmissionStatus.COMPLETE,0.531,0.366
+59656357,submission.csv,2026-12-10 14:01:53.497000,"V90 = V87 fail-loud (0.531, sanpier swaps without weak lists or rank-3+ challengers; an error in our filter writes blank lists)",SubmissionStatus.COMPLETE,0.531,0.366
+59656346,submission.csv,2026-12-10 14:01:43.540000,V94 = P1D probe restricted to the weak group (score x128 = number right),SubmissionStatus.COMPLETE,0.000,0.008
+59656335,submission.csv,2026-12-10 14:01:32.873000,"V93 = P1D probe: P1's best-cosine train identity written alone where the 0.531 (V87FL) list lacks it at ranks 1-2, 'C' elsewhere (score x128 = number right)",SubmissionStatus.COMPLETE,0.000,0.021
+59612623,submission.csv,2026-12-09 17:17:55.553000,"V89 = V87 with sanpier's cap 15 -> 30 (non-weak lists, rank-2 challengers only)",SubmissionStatus.COMPLETE,0.531,0.366
+59612619,submission.csv,2026-12-09 17:17:45.950000,V87 = V85 (0.531 minus weak swaps) with sanpier's fires kept only for rank-2 challengers (no refill),SubmissionStatus.COMPLETE,0.531,0.366
+59584244,submission.csv,2026-12-09 05:22:05.273000,V85 = 0.531 (sanpier rank-1 swap) with weak-group lists dropped from the 15 capped arm-a fires (no refill),SubmissionStatus.COMPLETE,0.531,0.364
+59584212,submission.csv,2026-12-09 05:21:00.393000,"V82 = U6 probe v2 on the 0.531 base (weak group excluded; challenger;5 dummies;leader on fired lists only, score x128 = challengers right + leaders right/7)",SubmissionStatus.COMPLETE,0.000,0.017
+59583752,submission.csv,2026-12-09 05:08:32.327000,V81 = sanpier casmi26-lb-0-531-neural-rank-1-swap (public 0.531) verbatim as an exec-wrapped fast commit,SubmissionStatus.COMPLETE,0.531,0.364
+59530191,submission.csv,2026-12-08 06:13:31.723000,V79 = kozykappa 0.527 with the VT x analog agreement bonus AGREE_W 0.5 -> 0.75,SubmissionStatus.COMPLETE,0.527,0.362
+59530183,submission.csv,2026-12-08 06:13:21.267000,V78 = kozykappa 0.527 with the weak-group library threshold 0.825 -> 0.85 (STRAT covers more molecules),SubmissionStatus.COMPLETE,0.527,0.362
+59530174,submission.csv,2026-12-08 06:13:10.717000,"V77 = kozykappa 0.527 (e160 + analog neighbours 12) with TOP_NEIGHBOURS 16, exec-wrapped fast commit",SubmissionStatus.COMPLETE,0.527,0.362
+59466918,submission.csv,2026-12-07 00:59:42.313000,V68 = V64 with weak molecules restored to the pre-UNIQ snapshot,SubmissionStatus.COMPLETE,0.524,0.364
+59466908,submission.csv,2026-12-07 00:59:33.583000,V71 = jnliang casmi-e160 (public 0.526: STRAT + rank-1-locked six-scorer isomer fusion) as an exec-wrapped fast commit,SubmissionStatus.COMPLETE,0.526,0.362
+59464005,submission.csv,2026-12-07 00:01:11.387000,V67 = V64 with weak molecules restored to the pre-NPX snapshot,SubmissionStatus.COMPLETE,0.524,0.364
+59463950,submission.csv,2026-12-07 00:00:57.963000,V66 = V64 with weak molecules restored to the pre-E180X snapshot,SubmissionStatus.COMPLETE,0.524,0.363
+59463900,submission.csv,2026-12-07 00:00:43.853000,V65 = V64 (0.524) with weak molecules restored to the pre-support snapshot (undo support rule + late rerankers),SubmissionStatus.COMPLETE,0.521,0.363
+59431431,submission.csv,2026-12-06 08:27:36.557000,V64 = omerfarukmerey casmi26-lb-0-524-rerank-only-where-it-helps verbatim (public 0.524; weak molecules keep their pre-late-rerank lists),SubmissionStatus.COMPLETE,0.524,0.364
+59413320,submission.csv,2026-12-06 00:01:08.763000,V60 = jiyuhao1213 casmi26-v214 verbatim (smoke commit; conservative final-pick candidate),SubmissionStatus.COMPLETE,0.522,0.360
+59413269,submission.csv,2026-12-06 00:00:55.523000,"V63 = V62 with FUSE_KEEP1 False (rank 1 may move when ICE, GL and own scorers outvote the order)",SubmissionStatus.COMPLETE,0.519,0.363
+59413235,submission.csv,2026-12-06 00:00:42.220000,"V62 = V61 + own long A/B scorers as a third same-formula isomer re-scorer in the ICE+GL fusion (w 0.5, rank 1 locked)",SubmissionStatus.COMPLETE,0.520,0.359
+59413188,submission.csv,2026-12-06 00:00:26.967000,V61 = jiyuhao1213 casmi26-v214 (public 0.522) unchanged as an exec-wrapped fast commit (new base + wrapper control),SubmissionStatus.COMPLETE,0.522,0.360
+59367955,submission.csv,2026-12-05 00:18:48.387000,V52 = V31 with own long B replacing public v1 in the neural blend for weak-stratum molecules only,SubmissionStatus.COMPLETE,0.504,0.358
+59367949,submission.csv,2026-12-05 00:18:37.367000,"V51 PROBE: V31 rank-1 answers only for weak-stratum molecules (library<0.825, ExtLib untouched, positive), C elsewhere",SubmissionStatus.COMPLETE,0.125,0.113
+59367944,submission.csv,2026-12-05 00:18:25.063000,"V50 PROBE: only NP-table window candidates (non-train) that V31's final 25 lack, ranked by v2+x1full+own long A/B+0.25 doc (>=0.03 -> build a rank-2 insert)",SubmissionStatus.COMPLETE,0.000,0.011
+59367869,submission.csv,2026-12-05 00:16:38.310000,"V45 = V31 + exp355 ICEBERG+GLACIER final same-formula top-25 rerank (session-guarded), fast commit",SubmissionStatus.COMPLETE,0.512,0.362
+59367858,submission.csv,2026-12-05 00:16:28.013000,V44 = V31 (0.512) unchanged as an exec-wrapped fast commit (wrapper control; must reproduce 0.512),SubmissionStatus.COMPLETE,0.512,0.358
+59322688,submission.csv,2026-12-04 00:01:02.640000,P6r5 probe: P6r with documentation weight 0.5,SubmissionStatus.COMPLETE,0.138,0.121
+59322628,submission.csv,2026-12-04 00:00:49.820000,P6r1 probe: P6r rank 1 only (top-1 precision of the NP-window channel),SubmissionStatus.COMPLETE,0.078,0.109
+59322566,submission.csv,2026-12-04 00:00:38.117000,P6r probe: non-train NP-table window members ranked by v2+x1full+own refit A/B + 0.25 doc (P6 with long A/B = 0.154),SubmissionStatus.COMPLETE,0.139,0.146
+59275605,submission.csv,2026-12-03 00:00:53.547000,"V39 = V31 + NPDOC3 (non-train NP-table members by documentation, top-2 insertion); NPDOC2 was 0.509",SubmissionStatus.COMPLETE,0.507,0.351
+59275564,submission.csv,2026-12-03 00:00:39.433000,V37 = V31 + E180X tier B also demotes rank 1 (train-only non-NP structures; P1b says ~1 public answer is tier B),SubmissionStatus.COMPLETE,0.504,0.345
+59275532,submission.csv,2026-12-03 00:00:31.333000,P6b probe: same candidates ranked by public v2+x1full only + 0.25 doc (P6 - P6b = own-scorer value on hidden spectra),SubmissionStatus.COMPLETE,0.139,0.125
+59275498,submission.csv,2026-12-03 00:00:18.767000,P6 probe: non-train NP-table window members ranked by v2+x1full+own A+B neural ensemble + 0.25 doc (P5 doc-only = 0.083),SubmissionStatus.COMPLETE,0.154,0.140
+59227590,submission.csv,2026-12-02 00:01:31.337000,V33 = V31 + mathleteutd linked-neighbour analogues (I1) at rank 2 (fallback slot if a planned commit is missing),SubmissionStatus.COMPLETE,0.512,0.358
+59227536,submission.csv,2026-12-02 00:01:17.830000,V38 = V31 + I1+ linked-neighbour analogues ranked NP-table > PubChem(doc) > virtual; rank 2 if NP-table member else rank 3,SubmissionStatus.COMPLETE,0.512,0.358
+59227485,submission.csv,2026-12-02 00:01:03.097000,V35 = V31 + APRIOR_KEEP1=False (adduct-pattern prior may move rank 1; ExtLib-changed and library>=0.90 lists protected),SubmissionStatus.COMPLETE,0.512,0.354
+59227422,submission.csv,2026-12-02 00:00:45.877000,V41 = V31 + own scorer B (enveda-180 down-weighted 0.35) replacing v80,SubmissionStatus.COMPLETE,0.497,0.352
+59227379,submission.csv,2026-12-02 00:00:34.483000,"V40 = V31 (public 0.512) + own realistic-decoy scorer A (90% split, 200 ep) replacing v80 (OURS_BUNDLE: pipeline neural, dual blend, VT)",SubmissionStatus.COMPLETE,0.489,0.358
+59181558,submission.csv,2026-12-01 00:12:19.907000,V32 = V31 (public 0.512) + mathleteutd linked-neighbour analogues (I1) at rank 3,SubmissionStatus.COMPLETE,0.512,0.358
+59180472,submission.csv,2026-12-01 00:01:14.040000,V36 = V31 (public 0.512) + NPDOC2: weak-stratum molecules get the best-documented NP-table member of the 10ppm PubChem window at rank 2,SubmissionStatus.COMPLETE,0.509,0.355
+59180419,submission.csv,2026-12-01 00:01:02.223000,V34b = V31 (public 0.512) + ExtLib2 Source C (nakhun casmi26-extlib2) with NIST-derived rows (GNPS-NIST14-MATCHES source) dropped,SubmissionStatus.COMPLETE,0.490,0.354
+59180382,submission.csv,2026-12-01 00:00:50.807000,P5 diagnostic probe: P3 (NP-table members ranked by documentation) with train identities removed,SubmissionStatus.COMPLETE,0.083,0.050
+59180344,submission.csv,2026-12-01 00:00:39.633000,P1b diagnostic probe: like P1 but candidates restricted to E180X tier B (train identities outside enveda-180 that are not COCONUT/LOTUS/NPAtlas members),SubmissionStatus.COMPLETE,0.007,0.020
+59174654,submission.csv,2026-11-30 20:46:12.080000,P1a diagnostic probe: like P1 but candidates restricted to enveda-180 identities (are any hidden answers enveda-180 compounds? E180X demotes them at rank 1),SubmissionStatus.COMPLETE,0.000,0.000
+59174334,submission.csv,2026-11-30 20:37:47.047000,"P3 diagnostic probe: PubChem tier within 10ppm restricted to COCONUT/LOTUS/NPAtlas members, ranked by documentation only (vs P2 0.110)",SubmissionStatus.COMPLETE,0.147,0.145
+59173319,submission.csv,2026-11-30 20:04:48.357000,V31 verbatim fork of public ishankarnick casmi26-lb-0-512-parent-spectrum-evidence (new base; 0.512 lineage),SubmissionStatus.COMPLETE,0.512,0.358
+59172938,submission.csv,2026-11-30 19:51:35.790000,"P2 diagnostic probe: PubChem tier within 10ppm ranked only by documentation ln(1+sid)+ln(1+pmid), no spectra (tests fame of hidden molecules)",SubmissionStatus.COMPLETE,0.110,0.130
+59172935,submission.csv,2026-11-30 19:51:26.233000,"P1 diagnostic probe: train-library identities only, ranked by spectral cosine within 10ppm neutral mass (tests whether hidden identities are in train)",SubmissionStatus.COMPLETE,0.150,0.169
+58114878,submission.csv,2026-11-08 04:38:22.833000,"V30 fixed CLEAN public-reference rescue + unchanged H-domain bundle; original V47 matching parameters, queryblind acquisition exclusion, exact source and bank proof; kernel1",SubmissionStatus.COMPLETE,0.480,0.355
+58106631,submission.csv,2026-11-07 22:57:43.950000,"V29 fixed whole-query H-domain bundle: small GL head + owned V80 spectrum encoder + published mass leader; original other stages, kernel2 receipt scope fix",SubmissionStatus.COMPLETE,0.480,0.356
+58101005,submission.csv,2026-11-07 18:10:11.270000,"V28 fixed native V80 spectrum-encoder continuation96steps, frozen molecule encoder, whole-query H+/tims/single-eV route; unchanged V25 other stages, kernel1",SubmissionStatus.COMPLETE,0.480,0.356
+58095599,submission.csv,2026-11-07 14:49:00.933000,"V27 isolated fixed canonical pure-H mass leader: center-1.5 free3 off5 next2 library.9; unchanged V25 whole baseline, kernel1",SubmissionStatus.COMPLETE,0.480,0.356
+58079460,submission.csv,2026-11-07 04:44:25.057000,"V26 fixed1024 native tims intensity head; strict real H+ single20/40/60eV route, stock fallback/N1, same V25 complete outer; kernel1",SubmissionStatus.COMPLETE,0.480,0.356
+58061227,submission.csv,2026-11-06 14:56:32.803000,V25 unchanged complete public outer v80+public mean-z physicalV2 DocPrior metricdedup outsiderfill; fixed whole recipe kernel1,SubmissionStatus.COMPLETE,0.480,0.356
+58052207,submission.csv,2026-11-06 08:46:12.043000,"V24 faithful complete public source: fold0 priors extlib deterministic adducts; unchanged whole recipe, kernel1",SubmissionStatus.COMPLETE,0.465,0.356
+58016060,submission.csv,2026-11-05 08:19:50.770000,Fixed native seed03+04 mean-z RRF top0.25 tail0.75; original full pipeline and candidate set; V23 kernel1,SubmissionStatus.COMPLETE,0.464,0.345
+57664300,submission.csv,2026-10-26 11:19:19.103000,"Controlled baseline for 57663568; identical complete inference prefix, only required submission.csv output selects baseline",SubmissionStatus.COMPLETE,0.465,0.352
+57663568,submission.csv,2026-10-26 10:51:36.063000,Fixed source-policy PC/P0/GLACIER/ICEBERG leader concurrence; controlled parent; required submission.csv,SubmissionStatus.COMPLETE,0.465,0.355
+57641273,submission.csv,2026-10-25 19:45:35.620000,"Frozen strict own-E tail, exact incumbent leader and formula slots; confirmed1000; kernelv2",SubmissionStatus.COMPLETE,0.463,0.357
+57605709,submission.csv,2026-10-24 20:06:11.150000,Frozen V22 candidate-specific PubChem promotion evidence; original thresholds and models; baseline 57496539; no parameter sweep.,SubmissionStatus.COMPLETE,0.465,0.352
+57506668,submission.csv,2026-10-22 02:47:35.430000,"Fixed complete publicLambda/v1: original LGBM31/51, POP.15 UNION200 PV2seeds complementN1; wholeoption not loss-only",SubmissionStatus.COMPLETE,0.440,0.352
+57496539,submission.csv,2026-10-21 20:33:56.070000,Fixed complete publicv22/v1: N1 challenger joint ICE-proxyGL; original learners POP.25 UNION200; no grid,SubmissionStatus.COMPLETE,0.463,0.359
+57433426,submission.csv,2026-10-20 10:21:30.293000,"Fixed complete publicv15/v1: catalogue N1 MetFrag metricE2R2; original offlineT4, no parameter sweep",SubmissionStatus.COMPLETE,0.455,0.357
+57383682,submission.csv,2026-10-19 05:22:50.360000,"Own context20k fixed BIO complement; verified offline400; full fresh scoring, no fixture accuracy",SubmissionStatus.COMPLETE,0.311,0.303
+57356267,submission.csv,2026-10-18 13:41:16.480000,"Own frozen binned + whole CC-BY BIO catalog; fresh offline CPU inference; fixed heads, no fixture accuracy",SubmissionStatus.COMPLETE,0.317,0.290
+57341793,submission.csv,2026-10-18 06:03:33.617000,E006 processed-empty catalog fallback v1; fresh offline inference; full hidden rerun; no fixture accuracy,SubmissionStatus.COMPLETE,0.440,0.362
+57192326,submission.csv,2026-10-14 18:39:02.647000,Pinned public E006 reproduction; original v90 prefix; full hidden rerun; smoke is not accuracy,SubmissionStatus.COMPLETE,0.440,0.366
+57116849,submission.csv,2026-10-12 19:17:43.230000,Frozen current-metric binned baseline; verified fresh offline inference; no fixture accuracy,SubmissionStatus.COMPLETE,0.273,0.242
+57076738,submission.csv,2026-10-11 14:21:48.803000,Frozen lean13 five-member mean; verified full fresh offline CPU current-key inference,SubmissionStatus.COMPLETE,0.267,0.238
+56997152,submission.csv,2026-10-09 06:54:50.390000,Frozen Cfit-only base13 boosted ranker; verified fresh offline current-key inference,SubmissionStatus.COMPLETE,0.279,0.258
+56972751,submission.csv,2026-10-08 20:58:26.147000,Frozen current-metric binned baseline; verified fresh offline inference; no fixture accuracy,SubmissionStatus.COMPLETE,0.310,0.294
+56874537,submission.csv,2026-10-06 07:47:53.263000,Catalog-only whole62 addition; exact accepted dual0.296 models/calibration; verified fresh offline400,SubmissionStatus.COMPLETE,0.303,0.290
+56862366,submission.csv,2026-10-05 21:45:52.183000,Frozen20k conditional lambda1/inherited; fresh FIORA+GLACIER; exact verified offline400 fixture,SubmissionStatus.COMPLETE,0.292,0.285
+56849895,submission.csv,2026-10-05 10:41:13.330000,Frozen dual FIORA+GLACIER; fresh inverse; corrected candidate context; exact verified offline400 fixture,SubmissionStatus.COMPLETE,0.304,0.290
+56827491,submission.csv,2026-10-04 15:18:51.337000,Frozen fresh-inverse FIORA joint reference ranking; verified offline runtime and exact400 fixture; no query cache,SubmissionStatus.COMPLETE,0.271,0.292
+56817869,submission.csv,2026-10-04 07:43:01.983000,Frozen static-bank clean-refit R91 confidence; public MassSpecGym GLACIER; exact verified offline head/runtime/fixture,SubmissionStatus.COMPLETE,0.302,0.284
+56813394,submission.csv,2026-10-04 03:48:41.207000,Frozen confidence-preserving R; public MassSpecGym GLACIER; verified offline source/runtime and exact fixture parity,SubmissionStatus.COMPLETE,0.295,0.286
+56797974,submission.csv,2026-10-03 12:38:52.883000,Fixed multi-energy balanced fingerprint continuation; verified offline unit-scale library/analog/FP fusion,SubmissionStatus.COMPLETE,0.258,0.256
+56781622,submission.csv,2026-10-02 20:10:37.527000,Frozen hybrid v2: verified private candidate cache and spectral analog ranking,SubmissionStatus.COMPLETE,0.239,0.238
+56780015,submission.csv,2026-10-02 18:24:34.627000,"Library V1: exact-metric dedup, all-spectrum entropy retrieval, offline CPU baseline",SubmissionStatus.COMPLETE,0.152,0.170

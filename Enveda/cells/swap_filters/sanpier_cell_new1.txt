@@ -1,0 +1,17 @@
+            fires[arm], stats[arm] = e[:C2_CAP], dict(s, eligible=len(e), fired=min(len(e), C2_CAP))
+            if arm == C2_ARM and (C2_SKIP_WEAK or C2_MAX_CHAL_RANK):   # ours: weak-group and deep-challenger fires are dropped
+                try:                                                    # (no refill). Fail loud: an error in this block writes
+                    if C2_SKIP_WEAK:                                    # blank lists (score ~0), so a 0.531 shows it ran
+                        _wk = {str(m) for m in g['_weak_group'](work)}
+                        stats[arm]['weak_skipped'] = sum(x['mid'] in _wk for x in fires[arm])
+                        fires[arm] = [x for x in fires[arm] if x['mid'] not in _wk]
+                    if C2_MAX_CHAL_RANK:
+                        stats[arm]['deep_skipped'] = sum(int(x['rank']) > C2_MAX_CHAL_RANK for x in fires[arm])
+                        fires[arm] = [x for x in fires[arm] if int(x['rank']) <= C2_MAX_CHAL_RANK]
+                    stats[arm]['fired'] = len(fires[arm])
+                except Exception:
+                    if not rerun:
+                        raise
+                    _c2pd.DataFrame(dict(molecule_id=sub.molecule_id, smiles='C')).to_csv(sub_path, index=False)
+                    print('[ours] weak/rank filter failed: blank lists written (fail loud)', flush=True)
+                    raise

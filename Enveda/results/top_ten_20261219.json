@@ -1,0 +1,17 @@
+{
+  "observed_at_utc": "2026-12-19T11:40Z",
+  "source": "Final Private leaderboard (Kaggle API, leaderboard view), competition enveda-CASMI26-molecule-id-mass-spectra",
+  "metric": "Private MRR@25",
+  "rows": [
+    {"rank": 1, "team": "MarvinTMB", "score": "0.509"},
+    {"rank": 2, "team": "Ignis in Specu", "score": "0.486"},
+    {"rank": 3, "team": "Camaro", "score": "0.473"},
+    {"rank": 4, "team": "Jensen's mole(cule)s", "score": "0.465"},
+    {"rank": 5, "team": "Shehab Alshehabi", "score": "0.463"},
+    {"rank": 6, "team": "Kamil Machalica", "score": "0.455"},
+    {"rank": 7, "team": "Cooler Team Name", "score": "0.453"},
+    {"rank": 8, "team": "DrHB", "score": "0.453"},
+    {"rank": 9, "team": "pikachu", "score": "0.451"},
+    {"rank": 10, "team": "eviltsundera", "score": "0.449"}
+  ]
+}

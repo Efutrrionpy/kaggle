@@ -1,0 +1,4 @@
+C2_LIB_GUARD = 0.825        # arms a/b skip lists with a library match >= this (the e160 cell's _LIB_GUARD); None = no guard
+C2_SKIP_WEAK = True         # ours: drop weak-group lists from the capped fires (no refill); in the weak group the answer is
+                            # at rank 1 or absent, so a swap there can only lose
+C2_MAX_CHAL_RANK = 2        # ours: keep only fires whose challenger sits at this rank or better (None = any rank; no refill)

@@ -1,0 +1,40 @@
+{
+  "observed_at_utc": "2026-12-19T11:40Z",
+  "status": "FINAL_PRIVATE_BRONZE",
+  "competition": {
+    "competitionName": "enveda-CASMI26-molecule-id-mass-spectra",
+    "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "category": "Featured",
+    "deadline": "2026-12-14T23:59:00Z",
+    "submissionsDisabled": true,
+    "teamCount": 7275,
+    "metric": "MRR@25 on the stereo-free, tautomer-canonical InChIKey first block"
+  },
+  "competition_listing": {"userRank": 696, "teamCount": 7275},
+  "private_team_row": {"rank": 696, "displayScore": "0.374", "medal": "BRONZE (by rank; Kaggle's rule for 1,000+ teams)"},
+  "public_team_row": {"rank": 356, "displayScore": "0.535", "teamsListed": 7276},
+  "private_medal_boundaries": {
+    "rule": "1,000+ teams: gold top 10 + 0.2%, silver top 5%, bronze top 10%",
+    "gold": {"lastRank": 24, "score": "0.433"},
+    "silver": {"lastRank": 363, "score": "0.381"},
+    "bronze": {"lastRank": 727, "score": "0.374"},
+    "first": {"rank": 1, "score": "0.509"}
+  },
+  "intended_final_pair": [
+    {"ref": 59731896, "date": "2026-12-12 04:08:53", "public_score": "0.535", "private_score": "0.374",
+     "content": "0.532 base + swap filters + exclusion of the host's published examples and screening library"},
+    {"ref": 59741822, "date": "2026-12-12 08:19:08", "public_score": "0.535", "private_score": "0.374",
+     "content": "the same with the swap cap raised from 15 to 30 lists"}
+  ],
+  "best_private_not_selected": [
+    {"ref": 59834160, "date": "2026-12-14 00:01:17", "public_score": "0.535", "private_score": "0.375"},
+    {"ref": 59834221, "date": "2026-12-14 00:01:27", "public_score": "0.535", "private_score": "0.375"}
+  ],
+  "selection_note": "Kaggle's API exposes no selection flag. The team row's 0.374 matches the intended pair and excludes both 0.375 submissions; the row's date is the team's last submission, not the scoring one.",
+  "sources": {
+    "competition": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+    "leaderboard": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
+    "submissions": "scored_submissions_20261215.csv"
+  },
+  "privacy": "Team and account names, numeric team and account identities and the full leaderboard are not included."
+}
