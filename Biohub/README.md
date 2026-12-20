@@ -5,7 +5,9 @@
 
 | Final Private rank | Best selected Private score ↑ | Medal |
 |:---|:---|:---|
-| **1,714 / 4,020 teams** | **0.91051** | **None** |
+| **1,671 / 3,947 teams**¹ | **0.91051** | **None** |
+
+¹Kaggle's competition listing showed 1,671 / 3,947 on 20 December 2026 after a later leaderboard clean-up; the rank first published at the close was 1,714 / 4,020.
 
 Reconstructing 3D cell lineages from developmental microscopy using temporal
 3D U-Nets, node Transformers, a DeepCenter localization prior, and graph
@@ -40,7 +42,7 @@ five-frame encoders, self-supervision, and full-graph evaluation.
 | Baseline + collective-motion refinement | **0.94218** | 0.90743 | Selected |
 | Later native / learned-division / dense route | 0.938 | 0.904 | Not selected |
 
-The final team rank was **1,714 / 4,020**, with **no medal**.
+The final team rank is **1,671 / 3,947** in Kaggle's current listing (first published as 1,714 / 4,020), with **no medal**.
 The first two rows use saved five-decimal submission readbacks; the last uses
 saved three-decimal scores. [Official evidence and results](FINAL_RESULTS.md).
 

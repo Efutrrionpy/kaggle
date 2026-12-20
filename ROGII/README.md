@@ -5,7 +5,9 @@
 
 | Final rank | Private RMSE ↓ | Award |
 |:---|:---|:---|
-| **444th / 6,191 teams** | **8.889** | **Bronze medal** |
+| **442nd / 6,125 teams**¹ | **8.889** | **Bronze medal** |
+
+¹Kaggle's competition listing showed 442 / 6,125 on 20 December 2026 after a later leaderboard clean-up; the rank first published at the close was 444 / 6,191.
 
 Predicting the unseen True Vertical Thickness (TVT) tail of a horizontal well
 from its trajectory, Gamma Ray log, known TVT prefix, and paired typewell.

@@ -4,7 +4,7 @@
 
 | Final competition result | Outcome |
 |---|---|
-| Final Private leaderboard rank | **1,714th out of 4,020 teams** |
+| Final Private leaderboard rank | **1,671st out of 3,947 teams** (Kaggle listing, 2026-12-20, after a leaderboard clean-up; first published as 1,714th of 4,020) |
 | Best selected Private score | **0.91051** |
 | Medal | None |
 

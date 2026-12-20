@@ -8,15 +8,15 @@ components and recorded resource use.
 | Competition | Final Private result | Method | Study |
 |---|---|---|---|
 | **Kaggriculture · Silver** | **246 / 10,148** · **4644.3** BT score | Demonstration-derived programs + economic routing + service planning | [Methods](Kaggriculture/RESEARCH.md) · [Results](Kaggriculture/RESULTS.md) · [Costs](Kaggriculture/COSTS.md) |
-| **ROGII · Bronze** | **444 / 6,191** · **8.889** RMSE ↓ | CatBoost + geological projection + HMM alignment | [Methods and results](ROGII/README.md) |
+| **ROGII · Bronze** | **442 / 6,125** · **8.889** RMSE ↓ | CatBoost + geological projection + HMM alignment | [Methods and results](ROGII/README.md) |
 | **Enveda CASMI · Bronze** | **696 / 7,275** · **0.374** MRR@25 ↑ | Public retrieval and fusion stack + probe-checked library exclusion + swap filters | [Methods](Enveda/README.md) · [Results](Enveda/RESULTS.md) · [Costs](Enveda/COSTS.md) |
-| **Biohub · No medal** | **1,714 / 4,020** · **0.91051** score ↑ | Temporal 3D U-Nets + node Transformers + graph optimization | [Methods](Biohub/README.md) · [Results](Biohub/FINAL_RESULTS.md) · [Costs](Biohub/COSTS.md) |
+| **Biohub · No medal** | **1,671 / 3,947** · **0.91051** score ↑ | Temporal 3D U-Nets + node Transformers + graph optimization | [Methods](Biohub/README.md) · [Results](Biohub/FINAL_RESULTS.md) · [Costs](Biohub/COSTS.md) |
 
 **Medal tally: 0 Gold · 1 Silver · 2 Bronze.** Three awards across four
 competitions; each competition is counted once, not once per submission.
 The unmedaled Biohub entry does not add to the award count.
 [Underlying result records](assets/portfolio-results.json) were reconciled on
-22 October 2026; the Enveda entry was verified on 19 December 2026. Metrics
+22 October 2026; the Enveda entry was verified on 19 December 2026. ROGII and Biohub ranks were updated on 20 December 2026 to Kaggle's current listing after a leaderboard clean-up (previously 444 / 6,191 and 1,714 / 4,020; medals unchanged). Metrics
 have different meanings and are not compared across studies.
 
 ## Kaggriculture — competitive planning

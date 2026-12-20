@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
 <title id="title">Kaggle portfolio — three medals across four competitions</title>
-<desc id="desc">Final Private results: zero gold, one silver, two bronze, one unmedaled competition. Kaggriculture: silver, rank 246 of 10,148, score 4644.3. ROGII: bronze, rank 444 of 6,191, RMSE 8.889. Enveda CASMI 2026: bronze, rank 696 of 7,275, MRR@25 0.374. Biohub: no medal, rank 1,714 of 4,020, score 0.91051. Each competition counts once.</desc>
+<desc id="desc">Final Private results: zero gold, one silver, two bronze, one unmedaled competition. Kaggriculture: silver, rank 246 of 10,148, score 4644.3. ROGII: bronze, rank 442 of 6,125, RMSE 8.889. Enveda CASMI 2026: bronze, rank 696 of 7,275, MRR@25 0.374. Biohub: no medal, rank 1,671 of 3,947, score 0.91051. Each competition counts once.</desc>
 <defs>
 <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3fa"/><stop offset=".5" stop-color="#b5c3d5"/><stop offset="1" stop-color="#e4edf7"/></linearGradient>
 <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3cda1"/><stop offset=".5" stop-color="#bc7c49"/><stop offset="1" stop-color="#e2ae76"/></linearGradient>
@@ -43,8 +43,8 @@
 <text x="354" y="403" font-size="29" fill="#553b2a" font-family="Georgia, Times New Roman, serif">ROGII</text>
 <text x="354" y="433" font-size="15" fill="#8b715d" >Wellbore geology prediction</text>
 <line x1="354" y1="454" x2="564" y2="454" stroke="#e5cfb7"/>
-<text x="354" y="493" font-size="30" fill="#553b2a" font-weight="700">444</text>
-<text x="419" y="491" font-size="18" fill="#8b715d" >/ 6,191 teams</text>
+<text x="354" y="493" font-size="30" fill="#553b2a" font-weight="700">442</text>
+<text x="419" y="491" font-size="18" fill="#8b715d" >/ 6,125 teams</text>
 <text x="354" y="533" font-size="24" fill="#553b2a" font-weight="700">8.889</text>
 <text x="354" y="562" font-size="14" fill="#8b715d" >Final Private · RMSE ↓</text>
 <rect x="612" y="316" width="258" height="273" rx="14" fill="#f5eade" stroke="#e5cfb7"/>
@@ -63,8 +63,8 @@
 <text x="918" y="403" font-size="29" fill="#314a3c" font-family="Georgia, Times New Roman, serif">Biohub</text>
 <text x="918" y="433" font-size="15" fill="#6d8074" >3D cell tracking</text>
 <line x1="918" y1="454" x2="1128" y2="454" stroke="#d6dfd9"/>
-<text x="918" y="493" font-size="30" fill="#314a3c" font-weight="700">1,714</text>
-<text x="1005" y="491" font-size="18" fill="#6d8074" >/ 4,020 teams</text>
+<text x="918" y="493" font-size="30" fill="#314a3c" font-weight="700">1,671</text>
+<text x="1005" y="491" font-size="18" fill="#6d8074" >/ 3,947 teams</text>
 <text x="918" y="533" font-size="24" fill="#314a3c" font-weight="700">0.91051</text>
 <text x="918" y="562" font-size="14" fill="#6d8074" >Final Private · Score ↑</text>
 <text x="49" y="628" font-size="14" fill="#647178" >Official Private results · one award per competition</text>

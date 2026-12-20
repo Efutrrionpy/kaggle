@@ -3,7 +3,7 @@
 ## Outcome
 
 F57 finished with Private RMSE **8.889**, a final Private leaderboard rank of
-**444th out of 6,191 teams**, and a Bronze
+**444th out of 6,191 teams** as first published (442nd of 6,125 in Kaggle's listing on 20 December 2026, after a leaderboard clean-up), and a Bronze
 medal. Silver ended at rank 309 and RMSE 8.581, leaving a 0.308 gap.
 
 This is a successful Bronze result and an unsuccessful Silver objective. Both

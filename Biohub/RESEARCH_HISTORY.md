@@ -1,6 +1,6 @@
 # Biohub: models, results and measured resources
 
-**Final Private rank: 1,714 / 4,020 teams. Best selected Private score:
+**Final Private rank: 1,671 / 3,947 teams (first published as 1,714 / 4,020). Best selected Private score:
 0.91051. Medal: none.** [Official result evidence](FINAL_RESULTS.md).
 
 ## Approach and contribution
